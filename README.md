@@ -2,6 +2,11 @@
 
 Aplicación móvil multiplataforma desarrollada en **Flutter** para gestionar el inventario de comida disponible en casa (nevera, despensa y congelador), automatizar la lista de la compra, agilizar la visita al supermercado y sugerir qué cocinar aprovechando los alimentos antes de que caduquen.
 
+## 📲 Descarga directa para Android (APK)
+
+- **Último lanzamiento**: [Releases · v1.0.0](https://github.com/rolandoMDNA/alacena-virtual/releases/tag/v1.0.0)
+- **Descarga directa del APK firmado**: [Alacena-Virtual-v1.0.0.apk](https://github.com/rolandoMDNA/alacena-virtual/releases/download/v1.0.0/Alacena-Virtual-v1.0.0.apk)
+
 ## ✨ Características principales
 
 1. **Catálogo precargado (+70 productos habituales) + Creación manual**:
